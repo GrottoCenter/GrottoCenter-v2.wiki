@@ -1,4 +1,4 @@
-== Sommaire des outils associés à GrottoCenter ==
+== **# Sommaire des outils associés à GrottoCenter** ==
 
 Pour signaler les problèmes sur la V2 ou faire des proposition pour la V3
 https://github.com/GrottoCenter/GrottoCenter
